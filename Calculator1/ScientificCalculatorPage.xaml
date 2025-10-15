@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Calculator1.ScientificCalculatorPage" 
+             Title="Scientific Calculator">
+
+    <Grid RowDefinitions="Auto, 60, 60, 60, 60, 60, 60, 60, 60, 60" 
+          ColumnDefinitions="*, *, *, *, *"
+          Padding="10" 
+          RowSpacing="5" 
+          ColumnSpacing="5">
+
+        <Label x:Name="ResultLabel" 
+               Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="5" 
+               Text="0" 
+               FontSize="50" 
+               HorizontalTextAlignment="End" 
+               VerticalTextAlignment="Center" 
+               Margin="0, 20" />
+
+        <Button Text="Trig" Grid.Row="1" Grid.Column="0" />
+        <Button Text="Func" Grid.Row="1" Grid.Column="1" />
+        <Button Text="MC" Grid.Row="1" Grid.Column="2" />
+        <Button Text="MR" Grid.Row="1" Grid.Column="3" />
+        <Button Text="M+" Grid.Row="1" Grid.Column="4" />
+
+        <Button Text="π" Grid.Row="2" Grid.Column="0" Clicked="UnaryFunction_Clicked" />
+        <Button Text="e" Grid.Row="2" Grid.Column="1" Clicked="UnaryFunction_Clicked" />
+        <Button Text="C" Grid.Row="2" Grid.Column="2" Clicked="C_Clicked" />
+        <Button Text="⌫" Grid.Row="2" Grid.Column="3" />
+        <Button Text="÷" Grid.Row="2" Grid.Column="4" Clicked="Operator_Clicked" />
+
+        <Button Text="x²" Grid.Row="3" Grid.Column="0" Clicked="UnaryFunction_Clicked" />
+        <Button Text="1/x" Grid.Row="3" Grid.Column="1" Clicked="UnaryFunction_Clicked" />
+        <Button Text="|x|" Grid.Row="3" Grid.Column="2" Clicked="UnaryFunction_Clicked" />
+        <Button Text="mod" Grid.Row="3" Grid.Column="3" Clicked="Operator_Clicked" />
+        <Button Text="x" Grid.Row="3" Grid.Column="4" Clicked="Operator_Clicked" />
+
+        <Button Text="√x" Grid.Row="4" Grid.Column="0" Clicked="UnaryFunction_Clicked" />
+        <Button Text="7" Grid.Row="4" Grid.Column="1" Clicked="Number_Clicked" />
+        <Button Text="8" Grid.Row="4" Grid.Column="2" Clicked="Number_Clicked" />
+        <Button Text="9" Grid.Row="4" Grid.Column="3" Clicked="Number_Clicked" />
+        <Button Text="-" Grid.Row="4" Grid.Column="4" Clicked="Operator_Clicked" />
+
+        <Button Text="xʸ" Grid.Row="5" Grid.Column="0" Clicked="Operator_Clicked" />
+        <Button Text="4" Grid.Row="5" Grid.Column="1" Clicked="Number_Clicked" />
+        <Button Text="5" Grid.Row="5" Grid.Column="2" Clicked="Number_Clicked" />
+        <Button Text="6" Grid.Row="5" Grid.Column="3" Clicked="Number_Clicked" />
+        <Button Text="+" Grid.Row="5" Grid.Column="4" Clicked="Operator_Clicked" />
+
+        <Button Text="log" Grid.Row="6" Grid.Column="0" Clicked="UnaryFunction_Clicked" />
+        <Button Text="1" Grid.Row="6" Grid.Column="1" Clicked="Number_Clicked" />
+        <Button Text="2" Grid.Row="6" Grid.Column="2" Clicked="Number_Clicked" />
+        <Button Text="3" Grid.Row="6" Grid.Column="3" Clicked="Number_Clicked" />
+        <Button Text="=" Grid.Row="6" Grid.Column="4" Grid.RowSpan="2" Clicked="Equals_Clicked" />
+
+        <Button Text="ln" Grid.Row="7" Grid.Column="0" Clicked="UnaryFunction_Clicked" />
+        <Button Text="+/-" Grid.Row="7" Grid.Column="1" Clicked="UnaryFunction_Clicked" />
+        <Button Text="0" Grid.Row="7" Grid.Column="2" Clicked="Number_Clicked" />
+        <Button Text="." Grid.Row="7" Grid.Column="3" Clicked="Decimal_Clicked" />
+        
+        <Button Text="sin" Grid.Row="8" Grid.Column="0" Clicked="UnaryFunction_Clicked" />
+        <Button Text="cos" Grid.Row="8" Grid.Column="1" Clicked="UnaryFunction_Clicked" />
+        <Button Text="tan" Grid.Row="8" Grid.Column="2" Clicked="UnaryFunction_Clicked" />
+        <Button Text="exp" Grid.Row="8" Grid.Column="3" Clicked="UnaryFunction_Clicked" />
+        
+    </Grid>
+</ContentPage>
